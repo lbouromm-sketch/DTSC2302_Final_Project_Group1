@@ -194,7 +194,7 @@ Each rung adds one thing, so any gain can be traced to it:
 git clone https://github.com/lbouromm-sketch/DTSC2302_Final_Project_Group1.git
 cd DTSC2302_Final_Project_Group1
 pip install -r requirements.txt
-jupyter notebook Studio_2_Final_Project_WB.ipynb
+jupyter notebook Forecasting Fed Rate Expectations with CPI and Jobs Data Notebook.ipynb
 ```
  
 Run the notebook **top to bottom**.
@@ -214,30 +214,9 @@ Run the notebook **top to bottom**.
 7. 🌲 **Machine Learning Models:** Random Forest, XGBoost (with & without reports)
 8. 🎯 **Evaluation, Regime Breakdown & Conclusions:** H1, H2, SHAP, robustness
  
-### Repository Contents
- 
-```
-├── Studio_2_Final_Project_WB.ipynb   # Full analysis notebook
-├── DTSC2302_Group1_Final_Report.docx # Final report
-├── requirements.txt                  # Package versions (written by the notebook)
-├── README.md
-└── data/
-    ├── raw/                          # Cached FRED/ALFRED downloads
-    ├── monthly_aligned.csv           # One row per month (Part 2)
-    ├── features.csv                  # Final features + regime labels (Parts 3–4)
-    └── forecasts.csv                 # Every model's walk-forward forecasts
-```
  
 ---
- 
-## 🎯 Next Steps
- 
-1. **Measure surprises:** use actual minus consensus forecasts instead of reported levels
-2. **Go daily:** an event study around release days, where the reports' effect should be largest
-3. **More test windows:** rolling-origin evaluation for more statistical power
-4. **A more direct target:** fed funds futures measure expected Fed decisions with less noise
- 
----
+
  
 ## ✅ The Bottom Line
  
